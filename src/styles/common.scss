@@ -1,0 +1,57 @@
+@use './mixins' as *;
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    font-weight: normal;
+}
+
+html,
+body,
+#app {
+    min-height: 100vh;
+}
+
+#app {
+    width: 100%;
+}
+
+body {
+    color: var(--color-text);
+    background: var(--color-background);
+    line-height: 1.6;
+    font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        'Segoe UI',
+        Roboto,
+        Oxygen,
+        Ubuntu,
+        Cantarell,
+        'Fira Sans',
+        'Droid Sans',
+        'Helvetica Neue',
+        sans-serif;
+    font-size: 15px;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    @include theme-transition;
+}
+
+a,
+.green {
+    text-decoration: none;
+    color: var(--color-primary);
+    transition: background-color 0.3s ease;
+    padding: 3px;
+}
+
+@media (hover: hover) {
+    a:hover {
+        background-color: var(--color-primary-soft);
+    }
+}

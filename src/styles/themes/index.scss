@@ -1,0 +1,4 @@
+@use './base_theme';
+@use './dark_theme';
+// Element Plus 暗色主题 CSS 变量（作用于 html.dark）
+@use 'element-plus/theme-chalk/dark/css-vars.css';

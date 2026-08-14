@@ -1,0 +1,17 @@
+@use '../variables/index' as *;
+
+:root,
+html[data-theme='base'] {
+    --color-background: #{$color-white};
+    --color-background-soft: #{$color-white-soft};
+    --color-background-mute: #{$color-white-mute};
+    --color-border: #{$divider-light-2};
+    --color-border-hover: #{$divider-light-1};
+    --color-heading: #{$text-light-1};
+    --color-text: #{$text-light-1};
+    --color-text-muted: #{$text-light-2};
+    --color-primary: #{$accent-color};
+    --color-primary-soft: #{$accent-color-soft};
+    --color-shadow: #{$shadow-color};
+    --section-gap: #{$section-gap};
+}
