@@ -5,13 +5,11 @@ import ThemeSwitcher from '@/components/ThemeSwitcher.vue';
 import { APP_CONTEXT_KEY } from '@/composables/useAppContext';
 import { APP_TABS } from '@/constants/tabs';
 import { useThemeStore } from '@/stores/theme';
-import { useLocaleStore } from '@/stores/locale';
 
 defineOptions({ name: 'App' });
 
 const { t, locale } = useI18n();
 const themeStore = useThemeStore();
-const localeStore = useLocaleStore();
 
 const activeTab = ref('home');
 
